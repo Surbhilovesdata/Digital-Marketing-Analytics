@@ -298,7 +298,7 @@ Through this project, I gained practical experience in:
 
 13. Author
 
-[Your Name]
+Surabhi Sharma
 
 Data Analyst | Python | SQL | Power BI | Excel
 
