@@ -302,8 +302,8 @@ Surabhi Sharma
 
 Data Analyst | Python | SQL | Power BI | Excel
 
-- GitHub: [Add your GitHub profile URL]
-- LinkedIn: [Add your LinkedIn profile URL]
+- GitHub: https://github.com/Surbhilovesdata/Digital-Marketing-Analytics
+- LinkedIn: https://www.linkedin.com/in/surabhi-sharma-40731525b
 
 ---
 
