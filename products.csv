@@ -1,0 +1,11 @@
+product_id,product_name,category,list_price_inr,gross_margin_rate
+P001,Everyday Essentials Kit,Home & Living,899,0.48
+P002,Wireless Earbuds,Electronics,2499,0.34
+P003,Fitness Bottle,Sports & Fitness,599,0.52
+P004,Cotton Bedsheet Set,Home & Living,1599,0.43
+P005,Skincare Starter Pack,Beauty,1299,0.57
+P006,Smart Desk Lamp,Electronics,1899,0.38
+P007,Yoga Mat,Sports & Fitness,999,0.5
+P008,Travel Organizer,Accessories,749,0.46
+P009,Premium Gift Box,Lifestyle,2199,0.41
+P010,Daily Care Bundle,Beauty,1099,0.55

@@ -1,0 +1,31 @@
+campaign_id,campaign_name,channel,objective,target_segment,start_date,end_date,status
+CMP001,GoogleSearch_Acquisition,Google Search,Acquisition,Budget,2025-11-01,2026-10-31,Completed
+CMP002,GoogleSearch_Retargeting,Google Search,Retargeting,Regular,2025-11-01,2026-10-31,Completed
+CMP003,GoogleSearch_Conversion,Google Search,Conversion,Premium,2025-11-01,2026-10-31,Completed
+CMP004,GoogleSearch_Seasonal,Google Search,Seasonal,Budget,2025-11-01,2026-10-31,Completed
+CMP005,GoogleSearch_Brand,Google Search,Brand,Regular,2025-11-01,2026-10-31,Completed
+CMP006,MetaAds_Acquisition,Meta Ads,Acquisition,Budget,2025-11-01,2026-10-31,Completed
+CMP007,MetaAds_Retargeting,Meta Ads,Retargeting,Regular,2025-11-01,2026-10-31,Completed
+CMP008,MetaAds_Conversion,Meta Ads,Conversion,Premium,2025-11-01,2026-10-31,Completed
+CMP009,MetaAds_Seasonal,Meta Ads,Seasonal,Budget,2025-11-01,2026-10-31,Completed
+CMP010,MetaAds_Brand,Meta Ads,Brand,Regular,2025-11-01,2026-10-31,Completed
+CMP011,InstagramAds_Acquisition,Instagram Ads,Acquisition,Budget,2025-11-01,2026-10-31,Completed
+CMP012,InstagramAds_Retargeting,Instagram Ads,Retargeting,Regular,2025-11-01,2026-10-31,Completed
+CMP013,InstagramAds_Conversion,Instagram Ads,Conversion,Premium,2025-11-01,2026-10-31,Completed
+CMP014,InstagramAds_Seasonal,Instagram Ads,Seasonal,Budget,2025-11-01,2026-10-31,Completed
+CMP015,InstagramAds_Brand,Instagram Ads,Brand,Regular,2025-11-01,2026-10-31,Completed
+CMP016,Email_Acquisition,Email,Acquisition,Budget,2025-11-01,2026-10-31,Completed
+CMP017,Email_Retargeting,Email,Retargeting,Regular,2025-11-01,2026-10-31,Completed
+CMP018,Email_Conversion,Email,Conversion,Premium,2025-11-01,2026-10-31,Completed
+CMP019,Email_Seasonal,Email,Seasonal,Budget,2025-11-01,2026-10-31,Completed
+CMP020,Email_Brand,Email,Brand,Regular,2025-11-01,2026-10-31,Completed
+CMP021,Affiliate_Acquisition,Affiliate,Acquisition,Budget,2025-11-01,2026-10-31,Completed
+CMP022,Affiliate_Retargeting,Affiliate,Retargeting,Regular,2025-11-01,2026-10-31,Completed
+CMP023,Affiliate_Conversion,Affiliate,Conversion,Premium,2025-11-01,2026-10-31,Completed
+CMP024,Affiliate_Seasonal,Affiliate,Seasonal,Budget,2025-11-01,2026-10-31,Completed
+CMP025,Affiliate_Brand,Affiliate,Brand,Regular,2025-11-01,2026-10-31,Completed
+CMP026,OrganicSearch_Acquisition,Organic Search,Acquisition,Budget,2025-11-01,2026-10-31,Completed
+CMP027,OrganicSearch_Retargeting,Organic Search,Retargeting,Regular,2025-11-01,2026-10-31,Completed
+CMP028,OrganicSearch_Conversion,Organic Search,Conversion,Premium,2025-11-01,2026-10-31,Completed
+CMP029,OrganicSearch_Seasonal,Organic Search,Seasonal,Budget,2025-11-01,2026-10-31,Completed
+CMP030,OrganicSearch_Brand,Organic Search,Brand,Regular,2025-11-01,2026-10-31,Completed
