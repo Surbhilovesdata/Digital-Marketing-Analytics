@@ -209,6 +209,9 @@ SELECT CAST(SUM(net_revenue_inr)*1.0/NULLIF(COUNT(order_id),0) AS DECIMAL(10,2))
 SELECT c.customer_segment,SUM(o.net_revenue_inr) AS Total_Net_Revenue FROM customers c INNER JOIN orders o ON
 c.customer_id=o.customer_id GROUP BY c.customer_segment ORDER BY Total_Net_Revenue DESC;
 --Results:Regular customers contributed the highest net revenue:Rs 75,25,890.55
+
+
+
 SELECT COUNT(*) AS Total_Rows ,COUNT(distinct customer_id) AS Unique_Customers FROM 
 customer_churn_snapshot;
 SELECT COUNT(*) AS Total_Rows,COUNT(campaign_id) AS Non_null_campaign_ids,COUNT(DISTINCT campaign_id) AS Unique_campaign_ids
