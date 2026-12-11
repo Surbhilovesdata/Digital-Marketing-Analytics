@@ -22,8 +22,7 @@
 
 <img src="01_Marketing_Overview.png" alt="Marketing Overview dashboard preview" width="900">
 
-<sub><b>POWER BI REPORT PREVIEW</b> · Add your final dashboard screenshot here</sub>
-
+<sub><b>POWER BI REPORT DASHBOARD PREVIEW</b> · 
 
 ---
 
