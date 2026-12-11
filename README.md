@@ -181,9 +181,7 @@ SQL Server was used to perform business-oriented analysis across customer, campa
 
 `SELECT` · `WHERE` · `ORDER BY` · `GROUP BY` · `HAVING` · Aggregate functions · `JOINs` · CTEs · Subqueries · Window functions · Date functions · Conditional logic
 
-[![Open SQL Script](https://img.shields.io/badge/OPEN_SQL_SCRIPT-View_File-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)]
-(Digital_Marketing_Analysis.sql)
-
+[![OPEN SQL SCRIPT](https://img.shields.io/badge/OPEN_SQL_SCRIPT-View_File-blue)](Digital_Marketing_Analysis.sql)
 ## 📊 Power BI Dashboard
 
 The Power BI report contains three analytical pages covering marketing overview, customer acquisition and customer retention.
