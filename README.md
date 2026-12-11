@@ -1,16 +1,53 @@
-# Digital-Marketing-Analytics
+
+surbhi sharma <ssurbhi462@gmail.com>
+1:11 PM (1 minute ago)
+to me
+
+📊 Digital Marketing Analytics
 
 An End-to-End Data Analytics Project Using Python, SQL Server and Power BI
 
-1. Project Overview
+""Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)" (https://www.python.org/)
+""SQL Server" (https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)" (https://www.microsoft.com/en-us/sql-server)
+""Power BI" (https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)" (https://powerbi.microsoft.com/)
+""Pandas" (https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)" (https://pandas.pydata.org/)
+
+An end-to-end analytics project exploring digital marketing performance, customer acquisition, sales revenue and customer retention. The project uses Python for data preparation, SQL Server for database management and business analysis, and Power BI for interactive data visualisation.
+
+---
+
+📌 Table of Contents
+
+1. "Project Overview" (#-project-overview)
+2. "Business Objectives" (#-business-objectives)
+3. "Tools and Technologies" (#-tools-and-technologies)
+4. "Dataset Description" (#-dataset-description)
+5. "Data Cleaning and Preparation" (#-data-cleaning-and-preparation-python)
+6. "SQL Analysis" (#-sql-analysis-sql-server)
+7. "Power BI Dashboard" (#-power-bi-dashboard)
+8. "Key Business Insights" (#-key-business-insights)
+9. "Business Recommendations" (#-business-recommendations)
+10. "Project Structure" (#-project-structure)
+11. "Learning Outcomes" (#-learning-outcomes)
+12. "Author" (#-author)
+
+---
+
+🎯 Project Overview
 
 This project focuses on analysing digital marketing performance, customer acquisition, sales revenue and customer retention.
 
 The objective is to transform raw marketing and customer data into meaningful business insights using Python, SQL Server and Power BI.
 
-The project follows an end-to-end data analytics workflow, including data preparation, database management, SQL-based analysis, data modelling and interactive dashboard development.
+The project follows an end-to-end data analytics workflow, including:
 
-2. Business Objectives
+- Data inspection and preparation using Python.
+- Database storage and management using SQL Server.
+- Business-oriented analysis using SQL queries.
+- Data modelling and DAX calculations in Power BI.
+- Interactive dashboard development and visualisation.
+
+🎯 Business Objectives
 
 The project aims to answer the following business questions:
 
@@ -23,9 +60,9 @@ The project aims to answer the following business questions:
 - What does the customer churn distribution reveal?
 - How does purchase frequency vary across customers?
 
-3. Tools and Technologies
+🛠️ Tools and Technologies
 
-Tool| Purpose
+Tool / Technology| Purpose
 Python| Data cleaning and preparation
 Pandas| Data manipulation and transformation
 SQL Server| Database storage and SQL analysis
@@ -34,27 +71,27 @@ Power BI| Data modelling and interactive dashboards
 DAX| Measures and calculated columns
 Excel| Supporting data inspection and analysis
 
-4. Dataset Description
+🗂️ Dataset Description
 
 The project uses a relational dataset containing customer, marketing campaign, advertising performance, order and customer retention information.
 
 The database contains eight tables:
 
 Table| Description
-customers| Customer information and acquisition details
-campaigns| Marketing campaign information
-campaign_daily_performance| Daily campaign metrics, clicks, impressions, conversions and advertising spend
-orders| Customer order and revenue information
-order_items| Individual items associated with orders
-products| Product information
-touchpoints| Customer marketing touchpoint information
-customer_churn_snapshot| Customer purchase activity and churn classification
+"customers"| Customer information and acquisition details
+"campaigns"| Marketing campaign information
+"campaign_daily_performance"| Daily campaign metrics, clicks, impressions, conversions and advertising spend
+"orders"| Customer order and revenue information
+"order_items"| Individual items associated with orders
+"products"| Product information
+"touchpoints"| Customer marketing touchpoint information
+"customer_churn_snapshot"| Customer purchase activity and churn classification
 
 Database: "DigitalMarketAnalytics"
 
-Dataset source: [Add the original dataset source or describe how the dataset was generated].
+Dataset Source: [Add the original dataset source or describe how the dataset was generated.]
 
-5. Data Cleaning and Preparation – Python
+🐍 Data Cleaning and Preparation (Python)
 
 Python and Pandas were used to prepare and inspect the data before analysis.
 
@@ -77,13 +114,13 @@ A calculated column named "Campaign Display" was subsequently created in Power B
 
 This allows campaign-level reporting while maintaining transparency about missing attribution information.
 
-6. SQL Analysis – SQL Server
+🗄️ SQL Analysis (SQL Server)
 
 SQL Server was used to perform business-oriented analysis across customer, campaign, order and retention data.
 
 A total of 18 analytical exercises were completed.
 
-Customer Analysis
+1. Customer Analysis
 
 - Customer distribution by region.
 - Customer distribution by acquisition channel.
@@ -92,14 +129,14 @@ Customer Analysis
 - Monthly customer signup trends.
 - Customer acquisition by campaign.
 
-Marketing Campaign Analysis
+2. Marketing Campaign Analysis
 
 - Campaign-level click-through rate (CTR).
 - Campaign-level conversion rate.
 - Cost per click (CPC).
 - Campaign performance comparisons.
 
-Sales Analysis
+3. Sales Analysis
 
 - Orders per customer.
 - One-time versus repeat customers.
@@ -108,14 +145,14 @@ Sales Analysis
 - Average order value (AOV).
 - Revenue by customer segment.
 
-Customer Retention Analysis
+4. Customer Retention Analysis
 
 - Customer churn distribution.
 - Customer purchase frequency.
 - Cohort retention analysis.
 - Repeat purchasing behaviour.
 
-SQL concepts used include:
+SQL Concepts Used
 
 - SELECT, WHERE and ORDER BY
 - GROUP BY and HAVING
@@ -127,15 +164,15 @@ SQL concepts used include:
 - Date functions
 - Conditional logic
 
-7. Power BI Dashboard
+📊 Power BI Dashboard
 
 An interactive Power BI report was developed with three analytical pages.
 
-Page 1 – Marketing Overview
+Page 1 — Marketing Overview
 
 Provides a consolidated view of customer acquisition, order activity and revenue performance.
 
-Key metrics:
+Key Performance Indicators (KPIs):
 
 - Total Customers
 - Total Orders
@@ -151,11 +188,11 @@ Visualisations:
 
 Filters: Acquisition Channel and Year.
 
-Page 2 – Customer Acquisition
+Page 2 — Customer Acquisition
 
 Focuses on marketing campaign performance and acquisition efficiency.
 
-Key metrics:
+Key Performance Indicators (KPIs):
 
 - Total Campaigns
 - Total Advertising Spend
@@ -171,11 +208,11 @@ Visualisations:
 
 Filters: Campaign and Acquisition Channel.
 
-Page 3 – Customer Retention
+Page 3 — Customer Retention
 
 Examines customer purchasing patterns and churn behaviour.
 
-Key metrics:
+Key Performance Indicators (KPIs):
 
 - Total Customers
 - Repeat Customers
@@ -191,9 +228,29 @@ Visualisations:
 
 Filters: Acquisition Channel and Customer Segment.
 
-8. Key Business Insights
+Dashboard Preview
 
-The following findings were identified from the analysis:
+1. Marketing Overview
+
+"Marketing Overview" (Dashboard_Screenshots/01_Marketing_Overview.png)
+
+2. Customer Acquisition
+
+"Customer Acquisition" (Dashboard_Screenshots/02_Customer_Acquisition.png)
+
+3. Customer Retention
+
+"Customer Retention" (Dashboard_Screenshots/03_Customer_Retention.png)
+
+4. Power BI Data Model
+
+"Power BI Data Model" (Dashboard_Screenshots/04_PowerBI_Data_Model.png)
+
+«Note: Add the corresponding screenshot files to the "Dashboard_Screenshots" folder in this repository.»
+
+💡 Key Business Insights
+
+The following findings were identified from the analysis.
 
 Customer Acquisition
 
@@ -221,14 +278,16 @@ Customer Retention
 - 4,847 customers were classified as having no purchase.
 - 2,146 customers were classified as At Risk / Inactive.
 
-Note: Net revenue represents revenue after discounts as defined in the dataset. It should not be interpreted as profit.
+«Data validation note: The customer-status figures above need to be checked against the source data and the relevant Power BI measures before publication. Their reported total exceeds 10,000, so the categories may use different definitions or denominators.»
 
-9. Business Recommendations
+Revenue clarification: Net revenue represents revenue after discounts as defined in the dataset. It should not be interpreted as profit.
+
+📈 Business Recommendations
 
 Based on the observed patterns, the following areas could be considered for further business investigation:
 
 - Evaluate the performance and cost efficiency of different acquisition channels.
-- Investigate the missing campaign-level attribution to improve marketing measurement.
+- Investigate missing campaign-level attribution to improve marketing measurement.
 - Examine customer segments with stronger repeat-purchase behaviour.
 - Develop targeted retention initiatives for customers classified as At Risk / Inactive.
 - Monitor campaign CTR, conversion rate and CPC together rather than evaluating campaigns using a single metric.
@@ -236,25 +295,7 @@ Based on the observed patterns, the following areas could be considered for furt
 
 These are analytical recommendations based on the observed data, not measured outcomes of implemented business actions.
 
-10. Dashboard Screenshots
-
-Marketing Overview
-
-"Marketing Overview" (Dashboard_Screenshots/01_Marketing_Overview.png)
-
-Customer Acquisition
-
-"Customer Acquisition" (Dashboard_Screenshots/02_Customer_Acquisition.png)
-
-Customer Retention
-
-"Customer Retention" (Dashboard_Screenshots/03_Customer_Retention.png)
-
-Data Model and Relationships
-
-"Power BI Data Model" (Dashboard_Screenshots/04_PowerBI_Data_Model.png)
-
-11. Project Structure
+📁 Project Structure
 
 Digital-Marketing-Analytics/
 │
@@ -283,7 +324,7 @@ Digital-Marketing-Analytics/
 
 Folder and file names may be adjusted to match the final uploaded repository.
 
-12. Learning Outcomes
+🎓 Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -296,16 +337,15 @@ Through this project, I gained practical experience in:
 - Building interactive Power BI dashboards.
 - Translating analytical findings into business recommendations.
 
-13. Author
+👩‍💻 Author
 
 Surabhi Sharma
 
-Data Analyst | Python | SQL | Power BI | Excel
+Data Analytics | Python | SQL | Power BI | Excel
 
-- GitHub: https://github.com/Surbhilovesdata/Digital-Marketing-Analytics
-- LinkedIn: https://www.linkedin.com/in/surabhi-sharma-40731525b
+- GitHub: "Add your GitHub profile URL" (https://github.com/)
+- LinkedIn: "Add your LinkedIn profile URL" (https://www.linkedin.com/)
 
 ---
 
 This project was developed as part of my practical learning and portfolio development in Data Analytics.
-
