@@ -19,8 +19,7 @@
 
 
 
-<!-- Replace this image with your final dashboard screenshot.
-     Upload it to Dashboard_Screenshots/01_Marketing_Overview.png -->
+
 <img src="01_Marketing_Overview.png" alt="Marketing Overview dashboard preview" width="900">
 
 <sub><b>POWER BI REPORT PREVIEW</b> · Add your final dashboard screenshot here</sub>
@@ -120,9 +119,8 @@ The project uses a relational dataset containing customer, marketing campaign, a
 | `touchpoints` | Customer marketing touchpoint information |
 | `customer_churn_snapshot` | Customer purchase activity and churn classification |
 
-**Dataset source:** `[Add the original dataset source or describe how the dataset was generated.]`
+**Dataset source:** `Dataset source: This project uses a synthetic dataset designed for a fictional Indian e-commerce business. The data was created to simulate realistic customer behaviour, marketing campaigns, campaign performance, sales transactions, and customer retention over a 12-month period (November 2025 – October 2026). It is organised into eight interconnected CSV files and was used for practising data validation, SQL analysis, and Power BI reporting. The dataset does not represent an actual company or real customer records.
 
-> If the dataset was generated or adapted for practice, describe that accurately. Do not imply that it came from a real company unless verified.
 
 ## 🐍 Data Preparation · Python
 
