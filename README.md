@@ -1,24 +1,4 @@
 
-
-Skip to content
-Using Gmail with screen readers
-1 of 674
-Readme
-Inbox
-
-surbhi sharma <ssurbhi462@gmail.com>
-Attachments
-1:28 PM (0 minutes ago)
-to me
-
- One attachment
-  •  Scanned by Gmail
-Digital_Marketing_Analytics_README_Enhanced (1).md
-100%
-
-Markdown
-
-Preview
 <div align="center">
 # 📊 DIGITAL MARKETING ANALYTICS
 ### End-to-End Data Analytics | Python · SQL Server · Power BI
