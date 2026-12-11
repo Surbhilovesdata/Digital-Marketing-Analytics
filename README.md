@@ -181,7 +181,8 @@ SQL Server was used to perform business-oriented analysis across customer, campa
 
 `SELECT` · `WHERE` · `ORDER BY` · `GROUP BY` · `HAVING` · Aggregate functions · `JOINs` · CTEs · Subqueries · Window functions · Date functions · Conditional logic
 
-[![Open SQL Script](https://img.shields.io/badge/OPEN_SQL_SCRIPT-View_File-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](SQL/Marketing_Analysis.sql)
+[![Open SQL Script](https://img.shields.io/badge/OPEN_SQL_SCRIPT-View_File-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)]
+(Digital_Marketing_Analysis.sql)
 
 ## 📊 Power BI Dashboard
 
@@ -251,7 +252,7 @@ Examines customer purchasing patterns and churn behaviour.
   <br><sub><b>FIGURE 04</b> · Data Model & Relationships</sub>
 </p>
 
-> **Screenshot checklist:** Upload your four actual screenshots into `Dashboard_Screenshots/` and use the exact filenames shown in the image paths. Until then, GitHub may display broken-image placeholders.
+
 
 ## 💡 Key Findings
 
