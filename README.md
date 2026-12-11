@@ -305,6 +305,57 @@ Based on the observed patterns, the following areas could be considered for furt
 
 These are analytical recommendations based on the observed data, not measured outcomes of implemented business actions.
 
+Further Analysis & Opportunities for Improvement
+
+The current analysis provides an overview of customer acquisition, campaign performance, sales and customer retention. However, several areas could be explored further to support more informed marketing and business decisions.
+
+1. Improve Marketing Attribution
+
+- Investigate the 1,794 customer records with missing campaign IDs.
+- Review campaign tracking practices and introduce consistent UTM parameters.
+- Compare first-touch and last-touch attribution where sufficient touchpoint data is available.
+- Improve the reliability of channel and campaign performance reporting.
+
+Potential business benefit: Better attribution can help the business understand which marketing activities contribute to customer acquisition.
+
+2. Evaluate Campaign Profitability and Efficiency
+
+- Calculate Customer Acquisition Cost (CAC) by channel and campaign.
+- Analyse Return on Ad Spend (ROAS), where campaign-linked revenue is available.
+- Compare advertising expenditure with conversions and attributed revenue.
+- Investigate campaigns with high clicks but relatively low conversions.
+
+Potential business benefit: Marketing budget decisions can be based on conversion and revenue outcomes rather than clicks or CTR alone.
+
+3. Explore Customer Retention and Lifetime Value
+
+- Extend the existing cohort retention analysis.
+- Calculate repeat-purchase rates across customer segments and acquisition channels.
+- Estimate Customer Lifetime Value (CLV) using an appropriate observation period and clearly stated assumptions.
+- Investigate purchase gaps and customers who may be becoming inactive.
+
+Potential business benefit: This could help identify valuable customer groups and opportunities for targeted retention initiatives.
+
+4. Investigate the Customer Conversion Funnel
+
+- Examine the progression from marketing impressions to clicks, conversions and customer orders, where the data supports these stages.
+- Identify stages with relatively high drop-off.
+- Compare funnel performance across acquisition channels and campaigns.
+
+Potential business benefit: Understanding conversion drop-offs could help prioritise improvements to campaign messaging and the customer journey.
+
+5. Strengthen Reporting and Monitoring
+
+- Develop a regular campaign performance monitoring process.
+- Track CAC, ROAS, conversion rate, revenue and retention together.
+- Monitor missing attribution and data-quality issues.
+- Introduce consistent KPI definitions and reporting periods.
+
+Potential business benefit: More reliable reporting can support ongoing performance evaluation and better-informed decisions.
+
+Future Scope
+
+These are proposed extensions to the current project, not analyses or business outcomes already completed. They would require additional validation, suitable data and clearly defined measurement methods.
 ## 📁 Repository Structure
 
 ```text
