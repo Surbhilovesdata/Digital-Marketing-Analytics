@@ -282,14 +282,17 @@ The following findings were reported from the project analysis. Verify them agai
 
 | Customer classification | Reported count |
 |---|---:|
-| Repeat customers | 2,439 |
-| One-time customers | 2,953 |
+| Active| 3,007 |
 | No purchase | 4,847 |
 | At Risk / Inactive | 2,146 |
 
-> ⚠️ **Validation required:** These reported counts add up to 12,385, which is greater than the stated 10,000 customers. Confirm whether categories overlap or use different definitions/denominators. Correct the figures before publishing.
+**Purchase Frequency Analysis**
 
-**Revenue note:** Net revenue represents revenue after discounts as defined in the dataset. It should not be interpreted as profit.
+| Customer Classification | Customers |
+|---|---:|
+| Repeat Customers | 2,439 |
+| One-Time Customers | 2,953 |
+
 
 ## 💡 Business Recommendations
 
