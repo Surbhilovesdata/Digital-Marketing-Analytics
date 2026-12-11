@@ -205,7 +205,7 @@ A consolidated view of customer acquisition, order activity and revenue performa
 **Filters:** Acquisition Channel · Year
 
 <p align="center">
-  <img src="Dashboard_Screenshots/01_Marketing_Overview.png" alt="Marketing Overview dashboard" width="900">
+  <img src="01_Marketing_Overview.png" alt="Marketing Overview dashboard" width="900">
   <br><sub><b>FIGURE 01</b> · Marketing Overview</sub>
 </p>
 
@@ -224,7 +224,7 @@ Focuses on marketing campaign performance and acquisition efficiency.
 **Filters:** Campaign · Acquisition Channel
 
 <p align="center">
-  <img src="Dashboard_Screenshots/02_Customer_Acquisition.png" alt="Customer Acquisition dashboard" width="900">
+  <img src="02_Customer_Acquisition.png" alt="Customer Acquisition dashboard" width="900">
   <br><sub><b>FIGURE 02</b> · Customer Acquisition</sub>
 </p>
 
@@ -243,7 +243,7 @@ Examines customer purchasing patterns and churn behaviour.
 **Filters:** Acquisition Channel · Customer Segment
 
 <p align="center">
-  <img src="Dashboard_Screenshots/03_Customer_Retention.png" alt="Customer Retention dashboard" width="900">
+  <img src="03_Customer_Retention.png" alt="Customer Retention dashboard" width="900">
   <br><sub><b>FIGURE 03</b> · Customer Retention</sub>
 </p>
 
