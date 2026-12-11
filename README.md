@@ -142,7 +142,7 @@ These records were preserved rather than assigning unsupported campaign identifi
 This keeps missing campaign attribution visible rather than presenting unsupported campaign assignments.
 
 
-[View Python Notebook](01_Digital_Marketing_Data_Validation%20.ipynb)
+[![View Python Notebook](https://img.shields.io/badge/VIEW_PYTHON_NOTEBOOK-Open_Notebook-green)](01_Digital_Marketing_Data_Validation%20.ipynb)
 
 ## 🗄️ SQL Analysis
 
