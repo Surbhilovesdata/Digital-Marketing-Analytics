@@ -250,7 +250,7 @@ Examines customer purchasing patterns and churn behaviour.
 ### Power BI Data Model
 
 <p align="center">
-  <img src="Dashboard_Screenshots/04_PowerBI_Data_Model.png" alt="Power BI data model and relationships" width="900">
+  <img src="04_PowerBI_Data_Model.png" alt="Power BI data model and relationships" width="900">
   <br><sub><b>FIGURE 04</b> · Data Model & Relationships</sub>
 </p>
 
