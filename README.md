@@ -366,13 +366,13 @@ Digital-Marketing-Analytics/
 ├── README.md
 │
 ├── Python/
-│   └── Data_Cleaning.ipynb
+│   └── 01_Digital_Marketing_Data_Validation.ipynb
 │
 ├── SQL/
-│   └── Marketing_Analysis.sql
+│   └── Digital_Marketing_Analysis.sql
 │
 ├── PowerBI/
-│   └── Digital_Marketing_Analytics.pbix
+│   └── Digital_Marketing_Analytics_Dashboard.pbix
 │
 ├── Dashboard_Screenshots/
 │   ├── 01_Marketing_Overview.png
@@ -380,14 +380,10 @@ Digital-Marketing-Analytics/
 │   ├── 03_Customer_Retention.png
 │   └── 04_PowerBI_Data_Model.png
 │
-├── Database/
-│   └── Database_Schema_Notes.md
-│
 └── Dataset/
     └── README.md
 ```
 
-*Adjust folder and file names to match the actual repository contents.*
 
 ## 🚀 How to Explore This Project
 
@@ -397,7 +393,6 @@ Digital-Marketing-Analytics/
 4. View the Power BI screenshots above.
 5. Open the `.pbix` file in Power BI Desktop to interact with the report, if it is included in the repository.
 
-**Note:** If the dataset or Power BI file is not included in the public repository, explain how access can be requested or why the file is omitted.
 
 ## 🎓 Learning Outcomes
 
