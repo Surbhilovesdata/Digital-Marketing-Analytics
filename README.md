@@ -416,8 +416,8 @@ Through this project, I gained practical experience in:
 
 *Aspiring Data Analyst · Python · SQL · Power BI · Excel*
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SurBhilovesdata)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](ADD_YOUR_LINKEDIN_PROFILE_URL_HERE)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Surbhilovesdata)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surabhi-sharma-40731525b)
 
 ---
 
