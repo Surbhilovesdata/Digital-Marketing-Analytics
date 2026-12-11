@@ -142,8 +142,7 @@ These records were preserved rather than assigning unsupported campaign identifi
 This keeps missing campaign attribution visible rather than presenting unsupported campaign assignments.
 
 
-[View Python Notebook](01_Digital_Marketing_Data_Validation%20 .ipynb)
-
+[View Python Notebook](01_Digital_Marketing_Data_Validation .ipynb)
 ## 🗄️ SQL Analysis
 
 SQL Server was used to perform business-oriented analysis across customer, campaign, order and retention data.
