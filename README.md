@@ -21,7 +21,7 @@
 
 <!-- Replace this image with your final dashboard screenshot.
      Upload it to Dashboard_Screenshots/01_Marketing_Overview.png -->
-<img src="Dashboard_Screenshots/01_Marketing_Overview.png" alt="Marketing Overview dashboard preview" width="900">
+<img src="01_Marketing_Overview.png" alt="Marketing Overview dashboard preview" width="900">
 
 <sub><b>POWER BI REPORT PREVIEW</b> · Add your final dashboard screenshot here</sub>
 
