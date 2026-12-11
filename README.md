@@ -140,6 +140,7 @@ During data preparation, **1,794 out of 10,000 customers** were found to have mi
 These records were preserved rather than assigning unsupported campaign identifiers. A calculated column named `Campaign Display` was subsequently created in Power BI to display these records as **Unattributed**.
 
 This keeps missing campaign attribution visible rather than presenting unsupported campaign assignments.
+[View Python Notebook](01_Digital_Marketing_Data_Validation.ipynb)
 
 ## 🗄️ SQL Analysis
 
